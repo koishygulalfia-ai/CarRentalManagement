@@ -1,0 +1,26 @@
+[
+    {
+        "car_id": 1,
+        "brand": "Toyota",
+        "model": "Camry",
+        "year": 2022,
+        "daily_rate": 15000.0,
+        "available": true
+    },
+    {
+        "car_id": 2,
+        "brand": "Hyundai",
+        "model": "Elantra",
+        "year": 2021,
+        "daily_rate": 12000.0,
+        "available": true
+    },
+    {
+        "car_id": 3,
+        "brand": "Kia",
+        "model": "Sportage",
+        "year": 2023,
+        "daily_rate": 18000.0,
+        "available": true
+    }
+]
