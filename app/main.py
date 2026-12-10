@@ -280,6 +280,14 @@ def count_cars():
 
     print(f"Автокөліктердің жалпы саны: {len(cars)}")
 
+# 11. Қазір жалға берілген автокөліктер санын есептеу
+def count_rented_cars():
+
+    rented = sum(
+        not car.available for car in cars
+    )
+
+    print(f"Қазір жалға берілген автокөліктер саны: {rented}")
 
 # Негізгі мәзір
 def menu():
@@ -300,22 +308,24 @@ def menu():
         print("8. Жалға беру статистикасы")
         print("9. Орташа жалға беру құнын есептеу")
         print("10. Автокөліктер санын есептеу")
+        print("11. Жалға берілген автокөліктер санын есептеу")
         print("0. Бағдарламадан шығу")
 
         choice = input("\nТаңдауыңыз: ").strip()
 
         actions = {
-            "1": add_car,
-            "2": show_cars,
-            "3": search_car,
-            "4": rent_car,
-            "5": return_car,
-            "6": show_available_cars,
-            "7": show_rentals,
-            "8": rental_statistics,
-            "9": calculate_average_rental,
-            "10": count_cars
-        }
+    "1": add_car,
+    "2": show_cars,
+    "3": search_car,
+    "4": rent_car,
+    "5": return_car,
+    "6": show_available_cars,
+    "7": show_rentals,
+    "8": rental_statistics,
+    "9": calculate_average_rental,
+    "10": count_cars,
+    "11": count_rented_cars
+}
 
         if choice == "0":
 
