@@ -99,7 +99,7 @@ def search_car():
             print(car.display())
             return
 
-    print("Автокөлік табылмады!")
+    print(f"ID {car_id} бойынша автокөлік табылмады!")
 
 
 # 4. Автокөлікті жалға беру
